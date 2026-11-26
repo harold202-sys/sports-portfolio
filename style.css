@@ -1,0 +1,42 @@
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: darkblue;
+    font-size: 35px;
+}
+
+p {
+    color: black;
+    font-size: 18px;
+}h1 {
+    border: 2px solid darkblue;
+    padding: 10px;
+    margin: 20px;
+}
+@media screen and (max-width: 600px) {
+    body {
+        background-color: lightyellow;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
+h2 {
+    color: darkblue;
+    margin: 20px;
+}
+
+ul {
+    background-color: white;
+    padding: 20px 40px;
+    border: 2px solid darkblue;
+    margin: 20px;
+}
+
+body {
+    padding: 20px;
+}
